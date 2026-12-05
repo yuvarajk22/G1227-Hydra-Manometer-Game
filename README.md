@@ -1,4 +1,4 @@
- # Hydra Manometer (G1227)
+# Hydra Manometer (G1227)
 
 A 2D platformer built with HTML5 Canvas and plain JavaScript. No build step: open `index.html`.
 
@@ -10,7 +10,7 @@ Equalize and seal every U-tube before any of them blows, then reach the exit.
 |---|---| 
 | Move | A / D or left / right arrows |
 | Jump | W, up arrow or Space |
-| Drop through a ledge | S or down arrow |
+| Drop through a ledge | S or down arrow | 
 | Valve | Q / E, or hold left / right mouse button |
 | Pause / restart | P / R | 
 | Pick level | 1 / 2 |
