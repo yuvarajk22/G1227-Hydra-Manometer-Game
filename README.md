@@ -5,7 +5,7 @@ A 2D platformer built with HTML5 Canvas and plain JavaScript. No build step: ope
 ## Goal
 Equalize and seal every U-tube before any of them blows, then reach the exit.
 
-## Controls
+## Controls 
 | Action | Input |
 |---|---| 
 | Move | A / D or left / right arrows |
