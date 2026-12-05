@@ -12,7 +12,7 @@ Equalize and seal every U-tube before any of them blows, then reach the exit.
 | Jump | W, up arrow or Space |
 | Drop through a ledge | S or down arrow |
 | Valve | Q / E, or hold left / right mouse button |
-| Pause / restart | P / R |
+| Pause / restart | P / R | 
 | Pick level | 1 / 2 |
 
 ## Mechanics
