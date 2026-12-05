@@ -5,7 +5,7 @@ const files = [...fs.readFileSync(path.join(root, 'index.html'), 'utf8').matchAl
 const ctx = vm.createContext({});
 vm.runInContext(files.map((f) => fs.readFileSync(path.join(root, f), 'utf8')).join('\n') + '\nthis.G = G;', ctx);
 const G = ctx.G, DT = 1 / 60;
-
+ 
 const routes = [
   [['go', 260], ['seal', 0], ['go', 640], ['seal', 1], ['go', 915]],
   [['go', 300], ['seal', 0], ['go', 150], ['jump', 70], ['jump', 150], ['jump', 240], 
