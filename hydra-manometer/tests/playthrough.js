@@ -28,7 +28,7 @@ function play(level) {
         const hazard = s.silt.some((z) => Math.abs(z.y - (p.y + p.h)) < 2
           && (dir > 0 ? z.x - edge : edge - (z.x + z.w)) >= 0 && (dir > 0 ? z.x - edge : edge - (z.x + z.w)) < 20);
         if (hazard) keys.Space = true;
-        tick(keys);
+        tick(keys); 
       } else if (act === 'seal') {
         const t = s.tanks[arg];
         if (t.sealed) break;
